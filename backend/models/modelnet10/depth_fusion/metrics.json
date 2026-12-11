@@ -1,0 +1,9 @@
+{
+  "best_val_accuracy": 0.9799498746867168,
+  "best_epoch": 21,
+  "validation_correct": 782,
+  "validation_count": 798,
+  "checkpoint_sha256": "e7d0bce0c9adbaae6736a93b494421be40ff89492c76423fd1b6359e5d9ad0e3",
+  "source_checkpoint": "results/hw4/depth-fusion-24216402/seed0/frozen-best.pt",
+  "parameters": 167284
+}

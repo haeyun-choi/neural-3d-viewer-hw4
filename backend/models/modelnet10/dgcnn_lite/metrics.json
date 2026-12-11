@@ -1,0 +1,9 @@
+{
+  "best_val_accuracy": 0.9699248120300752,
+  "best_epoch": 37,
+  "validation_correct": 774,
+  "validation_count": 798,
+  "checkpoint_sha256": "1d7aeb0e74506132e49783b7a0e311dfdbc38d908478eee08a53fa0ae0af27c8",
+  "source_checkpoint": "results/hw4/isotropic-24213423/archives/dgcnn_lite-s0-anisotropic/best.pt",
+  "parameters": 63882
+}

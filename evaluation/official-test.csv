@@ -1,0 +1,4 @@
+model,seed0_correct,seed1_correct,seed2_correct,objects_per_seed,total_correct,total_decisions,mean_test_accuracy_percent
+e0,850,838,839,908,2527,2724,92.76798825256975
+dgcnn,833,853,841,908,2527,2724,92.76798825256975
+fusion,846,837,837,908,2520,2724,92.51101321585904

@@ -1,0 +1,40 @@
+{
+  "model": "depth_fusion",
+  "seed": 0,
+  "reference": "results/hw4/isotropic-24213423",
+  "map_size": 32,
+  "extent": 1.4,
+  "view_order": [
+    "front",
+    "side",
+    "top"
+  ],
+  "camera_axes": [
+    "-Y",
+    "+X",
+    "+Z"
+  ],
+  "image_channels": [
+    "occupancy",
+    "near_depth"
+  ],
+  "batch_size": 64,
+  "validation_batch_size": 64,
+  "augment": "E0 anisotropic scale, shift, clipped jitter once per batch before both branches",
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "min_lr_ratio": 0.05,
+  "frozen": {
+    "epochs": 32,
+    "branch_lr": 0.001
+  },
+  "joint": {
+    "epochs": 20,
+    "branch_lr": 0.0003,
+    "e0_lr": 3e-05
+  },
+  "precision": "float32; TF32 and AMP off",
+  "selection": "maximum validation correct, then minimum validation cross entropy, then earliest epoch; stage ties prefer frozen",
+  "split": "3,193 train / 798 validation, fixed split seed 0; official test excluded",
+  "e0_sha256": "26f93ee9d518c86e8857cb866491f46c3a52ec70f79af289b131e56adb41cbcc"
+}

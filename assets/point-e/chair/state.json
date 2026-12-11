@@ -1,0 +1,83 @@
+{
+  "id": "6b54896a-2cd7-43ce-b7c8-fa6877cc4fc3",
+  "prompt": "a wooden chair with a backrest",
+  "status": "ready",
+  "progress": "Ready",
+  "seeds": [
+    1019957132,
+    614960432,
+    1102368588
+  ],
+  "candidates": [
+    {
+      "number": 1,
+      "seed": 1019957132,
+      "prediction": "chair",
+      "probabilities": {
+        "bathtub": 1.2578670050000795e-10,
+        "bed": 2.566447619756218e-06,
+        "chair": 0.9999951124191284,
+        "desk": 2.3469175403079134e-07,
+        "dresser": 8.244519733580091e-09,
+        "monitor": 1.3500929263443595e-08,
+        "night_stand": 1.8025279047151344e-08,
+        "sofa": 1.5749112014518118e-09,
+        "table": 8.448536981120469e-09,
+        "toilet": 2.1157964056328638e-06
+      },
+      "points": 4096,
+      "mesh": {
+        "status": "none"
+      }
+    },
+    {
+      "number": 2,
+      "seed": 614960432,
+      "prediction": "chair",
+      "probabilities": {
+        "bathtub": 3.5585595581366647e-10,
+        "bed": 7.96067342889728e-06,
+        "chair": 0.9999898672103882,
+        "desk": 2.0555403068556188e-07,
+        "dresser": 5.052579510333999e-08,
+        "monitor": 5.834225902390244e-08,
+        "night_stand": 5.362920774132363e-07,
+        "sofa": 2.63445976145249e-09,
+        "table": 1.2862825826687185e-07,
+        "toilet": 1.1499136007842026e-06
+      },
+      "points": 4096,
+      "mesh": {
+        "status": "ready",
+        "progress": "Ready",
+        "vertices": 6224,
+        "faces": 12448,
+        "input_points": 4096,
+        "seconds": 5.742
+      }
+    },
+    {
+      "number": 3,
+      "seed": 1102368588,
+      "prediction": "chair",
+      "probabilities": {
+        "bathtub": 1.5297545452597205e-09,
+        "bed": 2.1930034563411027e-05,
+        "chair": 0.9999715089797974,
+        "desk": 9.570472911946126e-07,
+        "dresser": 1.2255905801339395e-07,
+        "monitor": 1.3455218095259625e-07,
+        "night_stand": 7.214340485006687e-07,
+        "sofa": 1.0110024817322483e-08,
+        "table": 1.5271470488187333e-07,
+        "toilet": 4.446909315447556e-06
+      },
+      "points": 4096,
+      "mesh": {
+        "status": "none"
+      }
+    }
+  ],
+  "seconds": 64.476,
+  "demo_candidate": 2
+}

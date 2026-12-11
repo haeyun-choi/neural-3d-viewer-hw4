@@ -1,0 +1,103 @@
+{
+  "split": "ModelNet10 official test",
+  "official_objects": 908,
+  "validation_objects": 798,
+  "points_per_object": 1024,
+  "classes": [
+    "bathtub",
+    "bed",
+    "chair",
+    "desk",
+    "dresser",
+    "monitor",
+    "night_stand",
+    "sofa",
+    "table",
+    "toilet"
+  ],
+  "test_xyz_sha256": "f2005318d79cf66b04a0c06998d05fe979f97a4a27b88660b786b527c0061f8f",
+  "cache_sha256": "a522b3f1e6137005ab4ccd554ff84549e045108e306bae3a5a9ed25214a8002c",
+  "runs": [
+    {
+      "model": "e0",
+      "seed": 0,
+      "best_epoch": 45,
+      "validation_correct": 780,
+      "official_correct": 850,
+      "checkpoint": "backend/models/modelnet10/depth_fusion/e0-seed0.pt",
+      "sha256": "26f93ee9d518c86e8857cb866491f46c3a52ec70f79af289b131e56adb41cbcc"
+    },
+    {
+      "model": "e0",
+      "seed": 1,
+      "best_epoch": 40,
+      "validation_correct": 780,
+      "official_correct": 838,
+      "checkpoint": "evaluation/checkpoints/e0-seed1.pt",
+      "sha256": "026cdf7c2c1bfa3bb4dd3e839fcbe40552b717affdb49977c9e01705b7e86221"
+    },
+    {
+      "model": "e0",
+      "seed": 2,
+      "best_epoch": 49,
+      "validation_correct": 779,
+      "official_correct": 839,
+      "checkpoint": "evaluation/checkpoints/e0-seed2.pt",
+      "sha256": "d745d458a87e32903a54c7d97fd6498d656f4f7b836e3e65f1df9cac1e03efe1"
+    },
+    {
+      "model": "dgcnn",
+      "seed": 0,
+      "best_epoch": 37,
+      "validation_correct": 774,
+      "official_correct": 833,
+      "checkpoint": "backend/models/modelnet10/dgcnn_lite/best.pt",
+      "sha256": "1d7aeb0e74506132e49783b7a0e311dfdbc38d908478eee08a53fa0ae0af27c8"
+    },
+    {
+      "model": "dgcnn",
+      "seed": 1,
+      "best_epoch": 44,
+      "validation_correct": 778,
+      "official_correct": 853,
+      "checkpoint": "evaluation/checkpoints/dgcnn-seed1.pt",
+      "sha256": "468e776890872932b060532ac6764d937d301eadc66eace09d4e700ad8c55f79"
+    },
+    {
+      "model": "dgcnn",
+      "seed": 2,
+      "best_epoch": 47,
+      "validation_correct": 777,
+      "official_correct": 841,
+      "checkpoint": "evaluation/checkpoints/dgcnn-seed2.pt",
+      "sha256": "12eae689ca5098344449604a391bd0ccf79478f4bccaa87121eff0c8f29fe61f"
+    },
+    {
+      "model": "fusion",
+      "seed": 0,
+      "best_epoch": 21,
+      "validation_correct": 782,
+      "official_correct": 846,
+      "checkpoint": "backend/models/modelnet10/depth_fusion/best.pt",
+      "sha256": "e7d0bce0c9adbaae6736a93b494421be40ff89492c76423fd1b6359e5d9ad0e3"
+    },
+    {
+      "model": "fusion",
+      "seed": 1,
+      "best_epoch": 22,
+      "validation_correct": 779,
+      "official_correct": 837,
+      "checkpoint": "evaluation/checkpoints/fusion-seed1.pt",
+      "sha256": "fbab25916eb70a8ae91ef4f1638ac97a5f69827b1f151453919a618450782f60"
+    },
+    {
+      "model": "fusion",
+      "seed": 2,
+      "best_epoch": 31,
+      "validation_correct": 781,
+      "official_correct": 837,
+      "checkpoint": "evaluation/checkpoints/fusion-seed2.pt",
+      "sha256": "f0700ed99a7b14fe486ff09f271308911191bf6d758cdd8c0ed62a5e3389b986"
+    }
+  ]
+}

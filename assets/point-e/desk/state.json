@@ -1,0 +1,47 @@
+{
+  "id": "4fe7baa7-8093-4ee9-857e-1577422f0dc4",
+  "prompt": "a desk",
+  "status": "ready",
+  "progress": "Ready",
+  "seeds": [
+    1315391586,
+    574415050,
+    1386225579
+  ],
+  "candidates": [
+    {
+      "number": 1,
+      "seed": 1315391586,
+      "prediction": "table",
+      "points": 4096,
+      "mesh": {
+        "status": "none"
+      }
+    },
+    {
+      "number": 2,
+      "seed": 574415050,
+      "prediction": "table",
+      "points": 4096,
+      "mesh": {
+        "status": "ready",
+        "progress": "Ready",
+        "vertices": 8258,
+        "faces": 16524,
+        "input_points": 4096,
+        "seconds": 5.278
+      }
+    },
+    {
+      "number": 3,
+      "seed": 1386225579,
+      "prediction": "night_stand",
+      "points": 4096,
+      "mesh": {
+        "status": "none"
+      }
+    }
+  ],
+  "seconds": 59.988,
+  "demo_candidate": 2
+}
